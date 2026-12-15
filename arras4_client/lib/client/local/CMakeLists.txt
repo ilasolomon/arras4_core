@@ -26,6 +26,7 @@ set_property(TARGET ${LibName}
 
 target_link_libraries(${LibName}
     PUBLIC
+        Boost::headers
         ${PROJECT_NAME}::arras4_log
         ${PROJECT_NAME}::arras4_athena
         ${PROJECT_NAME}::message_api
